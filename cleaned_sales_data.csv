@@ -1,0 +1,298 @@
+order_id,order_date,product_name,category,quantity,unit_price,sales,region,customer_type,payment_method
+ORD-1001,2025-03-19,Laptop,Electronics,4,54327.66,217310.64,West,New,UPI
+ORD-1002,2025-05-13,Mobile,Electronics,3,19712.24,19712.24,West,Returning,Net Banking
+ORD-1003,2025-04-01,Desk,Furniture,1,8910.69,8910.69,South,New,Net Banking
+ORD-1004,2025-04-09,Pen Pack,Stationery,4,53.23,212.92,South,New,Cash
+ORD-1005,2025-06-04,Laptop,Electronics,3,50201.99,150605.97,West,New,UPI
+ORD-1006,2025-01-13,Mobile,Electronics,4,17476.29,69905.16,West,New,Net Banking
+ORD-1007,2025-03-07,Notebook,Stationery,4,75.11,300.44,South,New,Cash
+ORD-1008,2025-06-16,Desk,Furniture,1,9329.49,9329.49,East,New,Net Banking
+ORD-1009,2025-01-14,Office Chair,Furniture,2,6331.6,12663.2,SOUTH,Returning,Cash
+ORD-1010,2025-03-01,OFFICE CHAIR,Furniture,1,6468.42,6468.42,North,Returning,UPI
+ORD-1011,2025-04-24,Water Bottle,Accessories,3,373.29,1119.87,East,New,Card
+ORD-1012,2025-06-01,Pen Pack,Stationery,5,53.05,265.25,South,Returning,Card
+ORD-1013,2025-05-30,Mobile,Electronics,4,16703.11,66812.44,North,Returning,Cash
+ORD-1014,2025-03-26,Pen Pack,Stationery,7,51.65,5165.0,East,New,Net Banking
+ORD-1015,2025-01-07,Desk,Furniture,3,9123.73,27371.19,North,New,Cash
+ORD-1016,2025-06-03,Office Chair,Furniture,4,6462.43,25849.72,East,New,Net Banking
+ORD-1017,2025-01-17,Desk,Furniture,4,9096.44,36385.76,East,Returning,Card
+ORD-1018,2025-06-26,Desk,Furniture,1,8886.09,8886.09,SOUTH,New,Card
+ORD-1019,2025-05-28,Water Bottle,Accessories,5,331.38,1656.9,North,Returning,Card
+ORD-1020,2025-01-23,Water Bottle,Accessories,2,361.33,722.66,West,Returning,Net Banking
+ORD-1021,2025-03-17,Water Bottle,Accessories,4,343.45,1373.8,West,New,Cash
+ORD-1022,2025-05-19,Headphones,Electronics,1,2295.02,2295.02,East,Returning,Card
+ORD-1023,2025-06-18,Notebook,Stationery,1,80.02,80.02,North,New,UPI
+ORD-1024,2025-02-12,Office Chair,Furniture,3,6345.33,19035.99,South,Returning,UPI
+ORD-1025,2025-03-03,Desk,Furniture,2,8257.77,16515.54,North,New,Net Banking
+ORD-1026,2025-03-24,Headphones,Electronics,5,2599.85,12999.25,South,Returning,Net Banking
+ORD-1027,2025-05-23,Headphones,Electronics,4,2608.45,10433.8,South,Returning,Card
+ORD-1028,2025-01-23,Laptop,Electronics,1,59428.63,59428.63,South,Returning,Cash
+ORD-1029,2025-04-09,Notebook,Stationery,2,81.27,162.54,North,New,Net Banking
+ORD-1030,2025-04-30,LAPTOP,Electronics,4,57414.09,229656.36,South,New,UPI
+ORD-1031,2025-04-24,Mobile,Electronics,3,18539.45,8555.86,North,Returning,Card
+ORD-1032,2025-02-03,Pen Pack,Stationery,1,49.94,49.94,South,Returning,Cash
+ORD-1033,2025-05-23,Notebook,Stationery,1,81.4,81.4,North,New,Net Banking
+ORD-1034,2025-04-21,Water Bottle,Accessories,3,339.28,1017.84,East,New,Cash
+ORD-1035,2025-03-26,Mobile,Electronics,5,17936.29,89681.45,West,New,Cash
+ORD-1036,2025-03-21,Headphones,Electronics,3,2495.35,7486.05,West,New,UPI
+ORD-1037,2025-06-21,Desk,Furniture,3,8580.56,25741.68,South,Returning,UPI
+ORD-1038,2025-03-07,Pen Pack,Stationery,3,45.22,135.66,West,New,Net Banking
+ORD-1039,2025-02-26,Desk,Furniture,1,9097.27,9097.27,North,Returning,UPI
+ORD-1040,2025-05-12,Laptop,Electronics,2,56753.65,113507.3,East,Returning,Net Banking
+ORD-1041,2025-06-25,Headphones,Electronics,1,2708.01,2708.01,North,New,Cash
+ORD-1042,2025-02-25,Mobile,Electronics,3,17535.32,52605.96,West,New,Net Banking
+ORD-1043,2025-04-25,Water Bottle,Accessories,2,5974.715,763.4,South,Returning,UPI
+ORD-1044,2025-02-02,Water Bottle,Accessories,2,380.52,761.04,North,Returning,Cash
+ORD-1045,2025-01-28,Headphones,Electronics,3,2746.19,8238.57,West,New,UPI
+ORD-1046,2025-01-21,Pen Pack,Stationery,5,53.93,269.65,East,New,Card
+ORD-1047,2025-03-15,Laptop,Electronics,4,56778.27,227113.08,South,Returning,Cash
+ORD-1048,2025-01-01,Notebook,Stationery,4,76.2,304.8,West,Returning,Cash
+ORD-1049,2025-06-10,Laptop,Electronics,1,58642.24,58642.24,North,Returning,Cash
+ORD-1050,2025-01-09,Headphones,Electronics,3,2687.28,8061.84,North,New,Card
+ORD-1051,2025-03-31,Water Bottle,Accessories,4,383.03,1532.12,East,New,Cash
+ORD-1052,2025-02-20,Water Bottle,Electronics,1,331.08,331.08,North,New,UPI
+ORD-1053,2025-06-16,Water Bottle,Accessories,1,350.44,350.44,East,Returning,UPI
+ORD-1054,2025-01-05,Office Chair,Furniture,1,6895.36,6895.36,East,New,UPI
+ORD-1055,2025-04-13,Pen Pack,Stationery,1,46.24,46.24,West,New,Card
+ORD-1056,2025-04-02,Water Bottle,Accessories,2,349.2,698.4,East,New,Net Banking
+ORD-1057,2025-03-31,Desk,Furniture,2,9764.66,19529.32,North,Returning,UPI
+ORD-1058,2025-05-11,Mobile,Electronics,4,16581.23,66324.92, north ,Returning,Card
+ORD-1059,2025-02-02,Laptop,Electronics,5,56056.47,280282.35,West,Returning,Net Banking
+ORD-1060,2025-06-02,Office Chair,Furniture,3,6870.19,20610.57,North,Returning,Cash
+ORD-1061,2025-03-25,HEADPHONES,Electronics,5,2648.41,13242.05,North,New,UPI
+ORD-1062,2025-05-16,Pen Pack,Stationery,4,53.68,214.72,East,New,Card
+ORD-1063,2025-01-21,Laptop,Electronics,7,54184.7,5418470.0,SOUTH,Returning,Net Banking
+ORD-1064,2025-02-18,Headphones,Electronics,3,2373.92,7121.76,North,Returning,UPI
+ORD-1065,2025-06-08,Pen Pack,Stationery,5,46.05,230.25,SOUTH,New,UPI
+ORD-1066,2025-02-27,Headphones,Electronics,1,2662.33,2662.33,South,Returning,Cash
+ORD-1067,2025-01-29,Water Bottle,Accessories,5,326.59,1632.95,South,Returning,Cash
+ORD-1068,2025-05-08,Office Chair,Furniture,1,5877.49,5877.49,North,New,Cash
+ORD-1069,2025-04-03,Pen Pack,Stationery,1,50.91,50.91,East,Returning,Card
+ORD-1070,2025-05-13,Pen Pack,Stationery,2,50.05,100.1,West,Returning,Net Banking
+ORD-1071,2025-06-10,Desk,Furniture,1,8426.7,8426.7,North,New,Cash
+ORD-1072,2025-02-20,Notebook,Stationery,3,78.66,235.98,North,New,Card
+ORD-1073,2025-01-17,Water Bottle,Accessories,3,322.12,966.36,West,New,Cash
+ORD-1074,2025-05-31,Office Chair,Furniture,5,5978.85,29894.25,West,Returning,Net Banking
+ORD-1075,2025-04-15,Mobile,Electronics,5,19087.29,95436.45,West,Returning,UPI
+ORD-1076,2025-05-29,Desk,Furniture,4,8342.19,33368.76,East,New,UPI
+ORD-1077,2025-05-22,Water Bottle,Accessories,5,347.4,8555.86,South,Returning,UPI
+ORD-1078,2025-03-20,Mobile,Electronics,2,16703.17,33406.34,South,New,Card
+ORD-1079,2025-04-01,Desk,Furniture,2,8761.52,17523.04,South,Returning,Card
+ORD-1080,2025-02-12,Office Chair,Furniture,2,6741.47,13482.94,South,Returning,Net Banking
+ORD-1081,2025-05-19,Notebook,Stationery,5,79.69,398.45,South,New,UPI
+ORD-1082,2025-02-06,Water Bottle,Accessories,5,360.68,1803.4,West,Returning,UPI
+ORD-1083,2025-02-01,Pen Pack,Stationery,4,47.88,191.52,East,New,Cash
+ORD-1084,2025-06-15,Desk,Furniture,4,9649.29,38597.16,North,Returning,UPI
+ORD-1085,2025-04-15,Notebook,Stationery,1,83.61,8555.86,North,Returning,Net Banking
+ORD-1086,2025-01-31,Notebook,Stationery,1,87.34,87.34,West,New,UPI
+ORD-1087,2025-06-17,Office Chair,Furniture,4,6883.65,27534.6,West,New,Card
+ORD-1088,2025-04-04,Notebook,Stationery,3,73.52,220.56,East,New,Cash
+ORD-1089,2025-03-27,Mobile,Electronics,3,18260.75,54782.25,South,Returning,UPI
+ORD-1090,2025-04-04,Notebook,Stationery,4,84.79,339.16,east ,New,UPI
+ORD-1091,2025-05-22,Mobile,Electronics,5,16631.04,83155.2,North,Returning,Cash
+ORD-1092,2025-06-15,Office Chair,Furniture,4,6394.19,25576.76,West,New,UPI
+ORD-1093,2025-05-28,Notebook,Stationery,2,86.37,172.74,West,Returning,Card
+ORD-1094,2025-02-26,Pen Pack,Stationery,2,48.14,96.28,North,Returning,Cash
+ORD-1095,2025-05-13,Laptop,Electronics,5,54316.94,271584.7,South,New,UPI
+ORD-1096,2025-03-06,Mobile,Electronics,3,19570.1,58710.3,West,Returning,Card
+ORD-1097,2025-01-01,Mobile,Electronics,2,19751.87,39503.74,East,Returning,Net Banking
+ORD-1098,2025-06-08,Office Chair,Furniture,1,6955.69,6955.69,East,New,Cash
+ORD-1099,2025-04-09,Office Chair,Furniture,3,6741.93,20225.79,east ,New,Card
+ORD-1100,2025-06-24,Notebook,Stationery,5,76.73,383.65,South,New,Card
+ORD-1101,2025-05-13,Laptop,Electronics,2,59602.86,119205.72,West,Returning,Cash
+ORD-1102,2025-05-04,Office Chair,Furniture,5,6992.96,34964.8,South,Returning,Net Banking
+ORD-1103,2025-01-05,Laptop,Electronics,1,60490.15,60490.15,East,New,UPI
+ORD-1104,2025-06-05,Desk,Furniture,1,9714.66,9714.66,North,New,Cash
+ORD-1105,2025-05-26,Office Chair,Furniture,1,6859.8,8555.86,North,New,Net Banking
+ORD-1106,2025-01-01,Headphones,Electronics,4,2268.08,9072.32,North,New,Cash
+ORD-1107,2025-06-23,Pen Pack,Stationery,4,53.01,212.04,North,New,Net Banking
+ORD-1108,2025-06-24,Mobile,Electronics,1,19083.47,19083.47,West,New,Net Banking
+ORD-1109,2025-03-22,Pen Pack,Stationery,4,53.38,213.52,North,New,Cash
+ORD-1110,2025-04-08,Laptop,Electronics,1,55049.84,55049.84,East,Returning,UPI
+ORD-1111,2025-05-27,Laptop,Electronics,3,51207.34,256036.7,East,New,Cash
+ORD-1112,2025-04-05,Laptop,Electronics,2,57308.95,114617.9,West,Returning,UPI
+ORD-1113,2025-01-01,Desk,Furniture,1,9209.36,9209.36,North,New,Net Banking
+ORD-1114,2025-03-08,Office Chair,Furniture,4,6075.07,24300.28,North,Returning,Cash
+ORD-1115,2025-04-08,Office Chair,Furniture,3,6446.13,32230.65,West,New,UPI
+ORD-1116,2025-02-14,Pen Pack,Stationery,3,46.45,139.35,West,Returning,Card
+ORD-1117,2025-02-16,Office Chair,Furniture,3,6759.71,20279.13,East,New,Net Banking
+ORD-1118,2025-05-05,Mobile,Electronics,1,18030.07,18030.07,South,Returning,Card
+ORD-1119,2025-06-20,Mobile,Electronics,1,16682.74,16682.74,South,New,Card
+ORD-1120,2025-03-14,Desk,Furniture,3,9199.78,27599.34,East,Returning,Card
+ORD-1121,2025-06-20,Mobile,Electronics,7,16983.46,1698346.0,East,Returning,Card
+ORD-1122,2025-03-27,Water Bottle,Accessories,1,344.29,344.29,South,New,Cash
+ORD-1123,2025-04-17,LAPTOP,Electronics,3,55723.49,167170.47,East,Returning,UPI
+ORD-1124,2025-02-14,Desk,Furniture,4,8669.19,8555.86,West,New,UPI
+ORD-1125,2025-04-05,Mobile,Electronics,3,18453.64,55360.92,South,Returning,UPI
+ORD-1126,2025-01-24,Pen Pack,Stationery,4,53.86,215.44,West,Returning,UPI
+ORD-1127,2025-02-14,Notebook,Stationery,3,84.8,254.4,South,Returning,Net Banking
+ORD-1128,2025-01-11,Office Chair,Furniture,3,6000.61,18001.83,North,Returning,Net Banking
+ORD-1129,2025-04-12,Pen Pack,Stationery,1,47.81,47.81,South,New,Cash
+ORD-1130,2025-06-12,Notebook,Stationery,2,83.88,167.76,North,New,Net Banking
+ORD-1131,2025-05-08,Notebook,Stationery,5,77.96,389.8,North,New,UPI
+ORD-1132,2025-04-01,Notebook,Stationery,1,77.84,77.84,West,New,Net Banking
+ORD-1133,2025-05-19,Office Chair,Furniture,4,6254.25,25017.0,West,New,UPI
+ORD-1134,2025-03-02,Pen Pack,Stationery,2,51.41,102.82,North,Returning,Cash
+ORD-1135,2025-05-09,Pen Pack,Stationery,3,46.64,139.92,North,New,Net Banking
+ORD-1136,2025-02-06,Water Bottle,Accessories,5,353.92,1769.6,West,Returning,Net Banking
+ORD-1137,2025-06-01,Notebook,Stationery,1,79.17,79.17,SOUTH,New,Cash
+ORD-1138,2025-03-28,Pen Pack,Stationery,4,49.34,197.36,South,Returning,Cash
+ORD-1139,2025-06-19,Headphones,Electronics,1,2703.55,2703.55,SOUTH,Returning,Cash
+ORD-1140,2025-06-29,Mobile,Electronics,2,17964.71,35929.42,East,Returning,Card
+ORD-1141,2025-06-01,Laptop,Electronics,1,52180.34,52180.34,West,Returning,UPI
+ORD-1142,2025-05-23,Desk,Furniture,4,9306.37,8555.86,West,Returning,Cash
+ORD-1144,2025-05-05,Headphones,Electronics,3,2634.31,7902.93,West,New,UPI
+ORD-1145,2025-01-22,Office Chair,Furniture,5,6613.26,33066.3,West,New,Card
+ORD-1146,2025-04-04,Desk,Furniture,3,9056.54,27169.62,North,New,Card
+ORD-1147,2025-03-12,Water Bottle,Accessories,5,359.16,1795.8,North,New,Card
+ORD-1148,2025-04-20,Headphones,Electronics,1,2262.41,2262.41,West,Returning,Card
+ORD-1149,2025-04-12,Office Chair,Furniture,2,6628.02,13256.04,North,New,Card
+ORD-1150,2025-05-09,Mobile,Electronics,4,18481.57,73926.28,West,Returning,UPI
+ORD-1151,2025-04-28,Water Bottle,Accessories,3,368.3,1104.9,West,Returning,UPI
+ORD-1152,2025-03-24,Headphones,Electronics,5,2641.0,13205.0,West,New,Cash
+ORD-1153,2025-04-27,Desk,Furniture,4,8892.16,35568.64,East,Returning,UPI
+ORD-1154,2025-01-28,Office Chair,Furniture,5,7129.95,35649.75,South,Returning,UPI
+ORD-1155,2025-01-01,Water Bottle,Accessories,4,339.25,1357.0,North,New,Cash
+ORD-1156,2025-06-07,Desk,Furniture,4,8981.46,35925.84,West,Returning,Card
+ORD-1157,2025-01-14,Headphones,Electronics,5,2455.79,12278.95,West,Returning,Cash
+ORD-1158,2025-02-17,Mobile,Electronics,3,5974.715,57262.26,West,New,Net Banking
+ORD-1159,2025-06-21,Mobile,Electronics,1,17541.73,17541.73,North,New,Cash
+ORD-1160,2025-04-29,Water Bottle,Accessories,4,364.93,1459.72,West,New,Net Banking
+ORD-1161,2025-03-10,Notebook,Stationery,4,84.81,339.24,North,Returning,Cash
+ORD-1162,2025-03-21,Laptop,Electronics,4,58939.38,235757.52,North,Returning,UPI
+ORD-1163,2025-05-17,Headphones,Electronics,4,2264.8,9059.2,South,Returning,Net Banking
+ORD-1164,2025-03-16,Desk,Furniture,3,8527.79,34111.16,West,Returning,Card
+ORD-1165,2025-05-08,Pen Pack,Stationery,5,47.99,239.95,East,New,Card
+ORD-1166,2025-06-05,Laptop,Electronics,2,59252.13,118504.26,North,Returning,Cash
+ORD-1167,2025-03-18,Notebook,Stationery,3,83.48,166.96,West,Returning,Net Banking
+ORD-1168,2025-04-07,Notebook,Stationery,2,78.53,157.06,North,New,UPI
+ORD-1169,2025-05-13,Mobile,Electronics,5,18723.17,93615.85,East,New,Card
+ORD-1170,2025-03-03,Office Chair,Furniture,5,6495.99,32479.95,North,New,Card
+ORD-1171,2025-04-10,Laptop,Electronics,1,51721.77,51721.77,North,New,Card
+ORD-1172,2025-03-22,Water Bottle,Accessories,4,339.03,1356.12, west,Returning,Net Banking
+ORD-1173,2025-06-26,Water Bottle,Accessories,4,352.86,1411.44,South,New,Net Banking
+ORD-1174,2025-06-10,Office Chair,Furniture,2,6272.95,12545.9,West,New,UPI
+ORD-1175,2025-04-22,Water Bottle,Accessories,4,356.35,1425.4,East,New,Card
+ORD-1176,2025-02-01,Pen Pack,Stationery,2,48.22,96.44,North,New,Net Banking
+ORD-1177,2025-02-15,Laptop,Electronics,2,55676.38,111352.76,West,Returning,Net Banking
+ORD-1178,2025-06-20,Notebook,Stationery,3,79.62,238.86,West,Returning,UPI
+ORD-1179,2025-02-18,Headphones,Electronics,5,2701.28,13506.4,West,New,Cash
+ORD-1180,2025-03-18,Mobile,Electronics,3,16566.82,49700.46,East,New,Net Banking
+ORD-1181,2025-01-26,Pen Pack,Stationery,3,49.33,8555.86,North,Returning,Net Banking
+ORD-1182,2025-01-10,Notebook,Stationery,1,72.66,72.66,North,Returning,Cash
+ORD-1183,2025-05-23,Water Bottle,Accessories,3,351.13,1053.39,South,New,Cash
+ORD-1184,2025-05-20,Pen Pack,Stationery,1,48.85,48.85,North,Returning,UPI
+ORD-1185,2025-03-30,Office Chair,Furniture,2,6242.69,12485.38,South,New,Card
+ORD-1186,2025-03-16,Mobile,Electronics,1,16603.45,16603.45,West,New,Cash
+ORD-1187,2025-01-06,Laptop,Electronics,3,54884.52,164653.56,South,New,Card
+ORD-1188,2025-04-06,Desk,Furniture,4,9614.17,38456.68,South,New,Card
+ORD-1189,2025-06-05,Desk,Furniture,2,8963.75,17927.5,East,New,Cash
+ORD-1190,2025-03-28,Notebook,Stationery,2,86.89,173.78,West,New,Card
+ORD-1191,2025-04-19,Pen Pack,Stationery,4,46.5,186.0,North,New,Cash
+ORD-1192,2025-06-17,Laptop,Electronics,5,49601.86,248009.3,North,Returning,Cash
+ORD-1193,2025-03-27,Mobile,Electronics,1,18432.54,18432.54,North,New,UPI
+ORD-1194,2025-03-30,Mobile,Electronics,3,19257.97,57773.91,North,New,Net Banking
+ORD-1195,2025-06-11,Desk,Furniture,4,8392.94,33571.76,West,Returning,Net Banking
+ORD-1196,2025-04-11,Headphones,Electronics,2,2709.4,5418.8,South,Returning,UPI
+ORD-1197,2025-05-13,Water Bottle,Accessories,5,340.31,1701.55,West,New,Card
+ORD-1198,2025-02-23,Desk,Furniture,4,9181.32,36725.28,North,Returning,Card
+ORD-1199,2025-06-05,Notebook,Stationery,2,73.25,146.5,North,Returning,Card
+ORD-1200,2025-04-29,Office Chair,Furniture,1,6065.13,6065.13,East,Returning,UPI
+ORD-1201,2025-01-23,Headphones,Electronics,4,2408.58,9634.32,West,New,UPI
+ORD-1202,2025-05-01,Mobile,Electronics,1,16717.39,16717.39, north ,New,Cash
+ORD-1203,2025-02-17,Pen Pack,Stationery,3,54.92,164.76,North,Returning,Cash
+ORD-1204,2025-03-11,Desk,Furniture,5,9152.35,45761.75,North,Returning,Net Banking
+ORD-1205,2025-01-30,Laptop,Electronics,5,55398.2,276991.0,East,New,Card
+ORD-1206,2025-01-24,Notebook,Stationery,1,81.51,81.51,South,New,UPI
+ORD-1207,2025-01-10,Water Bottle,Accessories,5,5974.715,1581.35,East,New,Cash
+ORD-1208,2025-04-22,Pen Pack,Stationery,5,47.54,237.7,East,New,UPI
+ORD-1209,2025-04-06,Desk,Furniture,2,9319.72,18639.44,East,Returning,UPI
+ORD-1210,2025-01-27,HEADPHONES,Electronics,4,2741.71,10966.84,South,Returning,UPI
+ORD-1211,2025-03-06,Water Bottle,Accessories,1,370.72,370.72,East,New,Card
+ORD-1212,2025-04-29,Water Bottle,Accessories,1,377.28,377.28,South,New,UPI
+ORD-1213,2025-02-17,Office Chair,Furniture,1,7100.01,7100.01,North,Returning,Cash
+ORD-1214,2025-02-13,Water Bottle,Accessories,3,378.88,1894.4,North,New,Card
+ORD-1215,2025-04-27,Water Bottle,Accessories,4,376.49,1505.96,South,New,UPI
+ORD-1216,2025-04-07,Laptop,Electronics,4,57542.5,230170.0,West,Returning,UPI
+ORD-1217,2025-05-06,Office Chair,Furniture,1,7025.17,7025.17,West,Returning,Net Banking
+ORD-1218,2025-03-19,Desk,Furniture,1,8467.92,8467.92,East,New,Cash
+ORD-1219,2025-05-25,Mobile,Electronics,5,17557.72,87788.6,East,Returning,Net Banking
+ORD-1220,2025-03-04,Notebook,Stationery,2,77.11,154.22,East,Returning,UPI
+ORD-1221,2025-04-14,Office Chair,Furniture,3,6632.31,19896.93,West,Returning,Card
+ORD-1222,2025-03-07,Laptop,Electronics,1,53649.27,53649.27,South,Returning,Cash
+ORD-1223,2025-01-09,Headphones,Electronics,1,2592.28,2592.28,South,New,Net Banking
+ORD-1224,2025-03-27,Notebook,Stationery,2,73.58,147.16,West,Returning,Net Banking
+ORD-1225,2025-06-25,Headphones,Electronics,2,2351.04,4702.08,North,New,UPI
+ORD-1226,2025-01-24,Laptop,Electronics,3,52353.84,8555.86,North,New,Card
+ORD-1227,2025-05-02,Laptop,Electronics,5,56677.71,283388.55,South,Returning,Cash
+ORD-1228,2025-02-26,Mobile,Electronics,2,17261.19,34522.38,West,New,Net Banking
+ORD-1229,2025-04-21,Pen Pack,Stationery,5,54.85,274.25,West,New,Net Banking
+ORD-1230,2025-06-19,Desk,Electronics,1,8348.03,8348.03,South,New,UPI
+ORD-1231,2025-05-14,Office Chair,Furniture,1,6949.54,6949.54,East,New,UPI
+ORD-1232,2025-03-23,Desk,Furniture,1,8555.86,8555.86,North,New,Net Banking
+ORD-1233,2025-05-14,Headphones,Electronics,3,2617.56,7852.68,South,Returning,Card
+ORD-1234,2025-01-06,Pen Pack,Stationery,3,52.6,157.8,West,New,Cash
+ORD-1235,2025-02-11,Desk,Furniture,5,8317.18,41585.9,West,Returning,Cash
+ORD-1236,2025-04-22,Office Chair,Furniture,2,6950.42,13900.84,North,Returning,Card
+ORD-1237,2025-06-08,LAPTOP,Electronics,3,52197.85,156593.55,East,New,Net Banking
+ORD-1238,2025-04-07,Desk,Furniture,5,8710.78,43553.9,East,Returning,Cash
+ORD-1239,2025-01-07,Headphones,Electronics,2,2330.63,4661.26,West,New,Net Banking
+ORD-1240,2025-02-20,Laptop,Electronics,4,55194.28,220777.12,South,New,UPI
+ORD-1241,2025-03-07,Office Chair,Furniture,3,6414.93,19244.79,North,New,Cash
+ORD-1242,2025-05-31,Mobile,Electronics,5,17935.31,89676.55,West,New,Cash
+ORD-1243,2025-01-30,Headphones,Electronics,3,2353.86,7061.58,South,Returning,Cash
+ORD-1244,2025-01-01,Office Chair,Furniture,1,7041.9,7041.9,South,Returning,UPI
+ORD-1245,2025-04-06,Laptop,Electronics,3,53904.96,161714.88,East,Returning,Cash
+ORD-1246,2025-05-28,Pen Pack,Stationery,5,53.18,265.9,East,New,Card
+ORD-1247,2025-05-03,Pen Pack,Stationery,3,54.21,54.21,South,Returning,Cash
+ORD-1249,2025-02-07,Notebook,Stationery,4,75.39,301.56,West,Returning,Card
+ORD-1250,2025-04-10,Headphones,Electronics,4,2251.15,9004.6,West,New,Card
+ORD-1251,2025-05-24,Water Bottle,Accessories,1,347.08,347.08,North,New,Cash
+ORD-1252,2025-01-28,Pen Pack,Stationery,4,48.93,195.72,West,Returning,Card
+ORD-1254,2025-04-05,Laptop,Electronics,3,59950.67,179852.01,South,Returning,Cash
+ORD-1255,2025-04-16,Laptop,Electronics,3,58806.08,235224.32,North,Returning,Card
+ORD-1256,2025-02-19,Headphones,Electronics,5,2624.81,13124.05,West,New,UPI
+ORD-1257,2025-03-07,Pen Pack,Stationery,4,48.02,192.08,West,Returning,Card
+ORD-1258,2025-06-10,Notebook,Stationery,4,78.45,313.8,East,New,UPI
+ORD-1259,2025-03-01,Desk,Furniture,3,9732.76,29198.28,South,New,UPI
+ORD-1260,2025-03-25,Office Chair,Furniture,2,6380.6,12761.2,South,New,Cash
+ORD-1261,2025-01-24,Pen Pack,Stationery,1,51.67,51.67,East,Returning,UPI
+ORD-1262,2025-05-25,Headphones,Electronics,1,2413.27,2413.27,North,New,Net Banking
+ORD-1263,2025-06-14,WATER BOTTLE,Accessories,5,332.27,1661.35,East,New,Cash
+ORD-1264,2025-02-20,Pen Pack,Stationery,2,46.39,92.78,South,New,UPI
+ORD-1265,2025-06-22,Water Bottle,Electronics,5,329.18,1645.9,East,Returning,UPI
+ORD-1266,2025-05-15,Pen Pack,Stationery,5,51.1,255.5,South,New,UPI
+ORD-1267,2025-04-04,Laptop,Electronics,2,60237.41,120474.82,South,New,UPI
+ORD-1268,2025-05-07,Desk,Furniture,1,8820.11,8820.11, north ,Returning,UPI
+ORD-1269,2025-06-02,Headphones,Electronics,3,2717.97,8153.91,West,New,Card
+ORD-1270,2025-03-21,Pen Pack,Stationery,3,49.9,149.7,East,Returning,Card
+ORD-1271,2025-06-21,Pen Pack,Stationery,2,54.13,108.26,West,New,Net Banking
+ORD-1272,2025-06-29,Water Bottle,Accessories,5,367.15,1835.75,West,New,Net Banking
+ORD-1273,2025-05-06,Laptop,Electronics,3,54520.97,163562.91,North,Returning,UPI
+ORD-1274,2025-03-25,Notebook,Stationery,2,76.12,152.24,East,New,Card
+ORD-1275,2025-02-22,Headphones,Electronics,2,2658.03,5316.06,West,Returning,Cash
+ORD-1276,2025-03-23,Headphones,Electronics,1,2418.06,2418.06,West,New,Net Banking
+ORD-1277,2025-04-19,Mobile,Electronics,1,18987.61,18987.61,North,New,Card
+ORD-1278,2025-06-20,OFFICE CHAIR,Furniture,5,6100.37,30501.85,North,New,Card
+ORD-1279,2025-02-22,Office Chair,Furniture,4,7062.77,28251.08,West,Returning,Cash
+ORD-1280,2025-02-14,Water Bottle,Accessories,1,370.35,370.35,South,New,Net Banking
+ORD-1281,2025-05-08,Mobile,Electronics,4,16602.64,66410.56,West,Returning,Cash
+ORD-1282,2025-02-13,Mobile,Electronics,3,18187.87,54563.61,East,New,UPI
+ORD-1283,2025-01-05,Pen Pack,Stationery,4,54.92,219.68,West,New,UPI
+ORD-1284,2025-01-22,Laptop,Electronics,1,57506.28,57506.28,West,New,Card
+ORD-1285,2025-02-07,Headphones,Electronics,3,2462.39,7387.17,North,New,UPI
+ORD-1286,2025-05-03,Pen Pack,Stationery,2,52.87,105.74,West,Returning,Net Banking
+ORD-1287,2025-02-12,Water Bottle,Accessories,3,337.51,1012.53,East,Returning,Net Banking
+ORD-1288,2025-02-18,Mobile,Electronics,3,19414.91,58244.73,North,Returning,Net Banking
+ORD-1289,2025-02-25,Water Bottle,Accessories,3,325.75,325.75,East,New,Cash
+ORD-1290,2025-01-16,Desk,Furniture,1,8100.93,8100.93,South,Returning,Net Banking
+ORD-1291,2025-05-15,Laptop,Electronics,1,56674.83,56674.83,West,New,Cash
+ORD-1292,2025-02-18,Laptop,Electronics,1,58968.81,58968.81,West,Returning,UPI
+ORD-1293,2025-03-18,Office Chair,Furniture,5,5970.58,29852.9,South,Returning,UPI
+ORD-1294,2025-02-06,Desk,Furniture,2,9454.19,18908.38,East,Returning,Net Banking
+ORD-1295,2025-03-16,Notebook,Stationery,3,77.89,233.67,North,Returning,Cash
+ORD-1296,2025-05-17,Notebook,Stationery,4,73.9,8555.86,North,New,Cash
+ORD-1297,2025-01-12,Mobile,Electronics,1,19163.19,19163.19,South,Returning,Net Banking
+ORD-1298,2025-02-02,Pen Pack,Stationery,1,51.54,51.54,South,Returning,Card
+ORD-1299,2025-06-22,Mobile,Electronics,5,19712.14,98560.7,West,New,Cash
+ORD-1300,2025-06-20,Desk,Furniture,2,9280.93,18561.86,South,New,UPI
